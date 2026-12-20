@@ -1,0 +1,20 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: FrostAid Winter Emergency Priority Intelligence
+
+Resources:
+  FrostAidPriorityFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: frostaid-priority-engine
+      Runtime: python3.11
+      Handler: app.lambda_handler
+      CodeUri: aws_lambda/
+      Timeout: 10
+      MemorySize: 128
+      Events:
+        PriorityAPI:
+          Type: Api
+          Properties:
+            Path: /priority
+            Method: post
