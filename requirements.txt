@@ -1,16 +1,2 @@
-
-
 streamlit==1.41.1
-
-
-fastapi==0.115.6
-uvicorn==0.34.0
-pydantic==2.10.4
-mangum==0.22.0
-SQLAlchemy
-psycopg2-binary
-python-dotenv
-scikit-learn
-numpy
-pandas
-requests
+requests==2.32.3
