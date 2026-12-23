@@ -1,5 +1,7 @@
 
 
+from mangum import Mangum
+
 from fastapi import FastAPI, Depends, HTTPException
 from sqlalchemy.orm import Session
 
@@ -446,3 +448,7 @@ def generate_missing_resource_recommendations(
         "updated_cases": updated_cases,
         "skipped_emergency_ids": skipped_cases
     }
+
+
+# AWS Lambda handler
+handler = Mangum(app)
