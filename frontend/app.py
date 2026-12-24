@@ -238,7 +238,7 @@ st.markdown("""
 import requests
 from datetime import datetime
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = st.secrets["API_URL"]
 
 
 st.sidebar.markdown("""
